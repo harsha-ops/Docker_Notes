@@ -58,3 +58,5 @@ Docker Image is a read only template which is built from the Dockerfile. It cont
 - docker stats --> is used to check the resource utilization of the container.
 - docker inspect --> is used to inspect the container.
 
+
+
